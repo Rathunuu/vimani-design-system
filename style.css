@@ -4,15 +4,15 @@
 ========================================= */
 
 :root {
-  --navy: #194773;
-  --teal: #357DAF;
-  --aqua: #DCEAF5;
-  --ice: #F2F7FB;
+  --navy: #0A2A4D;
+  --teal: #2E9AD6;
+  --aqua: #DCEEF8;
+  --ice: #F2F8FC;
   --white: #FFFFFF;
 
-  --text-primary: #16324A;
-  --text-muted: #53697C;
-  --divider: #D5E3EE;
+  --text-primary: #0F2B46;
+  --text-muted: #4F667A;
+  --divider: #D6E5F0;
 
   --font-primary: 'Plus Jakarta Sans', sans-serif;
 
@@ -32,9 +32,9 @@
   --radius-panel: 26px;
   --radius-input: 11px;
 
-  --shadow-card: 0 8px 28px rgba(25, 71, 115, 0.07);
-  --shadow-hover: 0 14px 35px rgba(25, 71, 115, 0.12);
-  --shadow-nav: 0 3px 15px rgba(25, 71, 115, 0.05);
+  --shadow-card: 0 8px 28px rgba(10, 42, 77, 0.07);
+  --shadow-hover: 0 14px 35px rgba(10, 42, 77, 0.12);
+  --shadow-nav: 0 3px 15px rgba(10, 42, 77, 0.05);
 
   --motion-fast: 80ms;
   --motion-base: 160ms;
