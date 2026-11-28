@@ -16,54 +16,78 @@
 <body>
 
   <header class="topbar">
-    <a href="#overview" class="brand">
+    <a href="#overview" class="brand" data-tab-link="overview">
       <img src="logo.png" alt="VIMANI logo" style="height:44px; width:auto; display:block;">
       <span><small>DESIGN SYSTEM</small></span>
     </a>
 
+    <nav class="top-tabs" aria-label="Main sections">
+      <button class="top-tab active" data-tab-btn="overview">Overview</button>
+      <button class="top-tab" data-tab-btn="foundations">Foundations</button>
+      <button class="top-tab" data-tab-btn="components">Components</button>
+      <button class="top-tab" data-tab-btn="patterns">Patterns</button>
+      <button class="top-tab" data-tab-btn="principles">Principles</button>
+    </nav>
+
     <div class="topbar-right">
-      <span class="version">VERSION 1.0</span>
-      <a href="#principles" class="topbar-link">Design principles ↗</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+        <span id="themeIcon">☾</span>
+        <span id="themeLabel">Dark</span>
+      </button>
+      <a href="https://vimani.io" target="_blank" rel="noopener" class="topbar-link">Live site ↗</a>
     </div>
   </header>
 
   <div class="app-layout">
 
     <aside class="sidebar">
-      <div class="sidebar-label">DESIGN SYSTEM</div>
+
+      <div class="search-box">
+        <span class="search-icon">⌕</span>
+        <input id="partSearch" type="text" placeholder="Find a part" aria-label="Find a part">
+        <kbd>/</kbd>
+      </div>
 
       <nav class="side-nav" aria-label="Design system navigation">
 
-        <a href="#overview" class="nav-link active">
-          01. Overview
-        </a>
-
-        <div class="nav-group">
-          <a href="#foundations" class="nav-link">
-            02. Foundations
-          </a>
-
-          <div class="nav-sub-links">
-            <a href="#colors" class="nav-link">Colour &amp; Surfaces</a>
-            <a href="#typography" class="nav-link">Typography</a>
-            <a href="#spacing" class="nav-link">Spacing &amp; Layout</a>
-            <a href="#surfaces" class="nav-link">Shape &amp; Material</a>
-            <a href="#motion" class="nav-link">Motion</a>
-            <a href="#icons" class="nav-link">Iconography</a>
-          </div>
+        <div class="side-group" data-group="overview">
+          <div class="sidebar-label">START HERE</div>
+          <a href="#overview" class="nav-link">Overview</a>
         </div>
 
-        <a href="#components" class="nav-link">
-          03. Components
-        </a>
+        <div class="side-group" data-group="foundations">
+          <div class="sidebar-label">FOUNDATIONS</div>
+          <a href="#foundations" class="nav-link">Introduction</a>
+          <a href="#colors" class="nav-link">Colour &amp; Surfaces</a>
+          <a href="#typography" class="nav-link">Typography</a>
+          <a href="#spacing" class="nav-link">Spacing &amp; Layout</a>
+          <a href="#surfaces" class="nav-link">Shape &amp; Material</a>
+          <a href="#motion" class="nav-link">Motion</a>
+          <a href="#icons" class="nav-link">Iconography</a>
+        </div>
 
-        <a href="#patterns" class="nav-link">
-          04. Patterns
-        </a>
+        <div class="side-group" data-group="components">
+          <div class="sidebar-label">COMPONENTS</div>
+          <a href="#components" class="nav-link">All components</a>
+          <a href="#comp-buttons" class="nav-link">Buttons</a>
+          <a href="#comp-cards" class="nav-link">Cards</a>
+          <a href="#comp-forms" class="nav-link">Form elements</a>
+          <a href="#comp-badges" class="nav-link">Badges</a>
+        </div>
 
-        <a href="#principles" class="nav-link">
-          05. Design Principles
-        </a>
+        <div class="side-group" data-group="patterns">
+          <div class="sidebar-label">PATTERNS</div>
+          <a href="#patterns" class="nav-link">Overview</a>
+          <a href="#navigation" class="nav-link">Navigation</a>
+          <a href="#responsive" class="nav-link">Responsive system</a>
+        </div>
+
+        <div class="side-group" data-group="principles">
+          <div class="sidebar-label">PRINCIPLES</div>
+          <a href="#principles" class="nav-link">Design Principles</a>
+        </div>
+
+        <p class="no-results" id="noResults">No parts found.</p>
 
       </nav>
 
@@ -77,7 +101,7 @@
     <main class="main-content">
 
       <!-- 01. OVERVIEW -->
-      <section id="overview" class="section overview-section">
+      <section id="overview" data-tab="overview" class="section overview-section">
 
         <span class="eyebrow">VIMANI / DESIGN SYSTEM</span>
 
@@ -143,7 +167,7 @@
 
 
       <!-- 02. FOUNDATIONS OVERVIEW -->
-      <section id="foundations" class="section">
+      <section id="foundations" data-tab="foundations" class="section">
 
         <span class="eyebrow">VIMANI / FOUNDATIONS</span>
 
@@ -186,7 +210,7 @@
 
 
       <!-- FOUNDATIONS / 01. COLOURS -->
-      <section id="colors" class="section">
+      <section id="colors" data-tab="foundations" class="section">
 
         <span class="eyebrow">FOUNDATIONS / 01</span>
 
@@ -266,7 +290,7 @@
 
 
       <!-- FOUNDATIONS / 02. TYPOGRAPHY -->
-      <section id="typography" class="section">
+      <section id="typography" data-tab="foundations" class="section">
 
         <span class="eyebrow">FOUNDATIONS / 02</span>
 
@@ -322,7 +346,7 @@
 
 
       <!-- FOUNDATIONS / 03. SPACING -->
-      <section id="spacing" class="section">
+      <section id="spacing" data-tab="foundations" class="section">
 
         <span class="eyebrow">FOUNDATIONS / 03</span>
 
@@ -356,7 +380,7 @@
 
 
       <!-- FOUNDATIONS / 04. SHAPE AND MATERIAL -->
-      <section id="surfaces" class="section">
+      <section id="surfaces" data-tab="foundations" class="section">
 
         <span class="eyebrow">FOUNDATIONS / 04</span>
 
@@ -405,8 +429,62 @@
       </section>
 
 
+      <!-- FOUNDATIONS / 05. MOTION -->
+      <section id="motion" data-tab="foundations" class="section">
+
+        <span class="eyebrow">FOUNDATIONS / 05</span>
+
+        <h2>Motion</h2>
+
+        <p class="section-intro">
+          Smooth and interactive movement that supports the user experience.
+        </p>
+
+        <div class="motion-list">
+          <div><strong>80ms</strong><span>Fast — color and opacity</span></div>
+          <div><strong>160ms</strong><span>Base — buttons and dropdowns</span></div>
+          <div><strong>280ms</strong><span>Slow — card and section reveals</span></div>
+          <div><strong>600ms</strong><span>Scene — hero and journey reveals</span></div>
+          <div><strong>900ms</strong><span>Special — featured visual sequences</span></div>
+        </div>
+
+        <div class="motion-demo">
+          <div class="motion-box"></div>
+          <p>Hover over the shape to preview the motion.</p>
+        </div>
+
+      </section>
+
+
+      <!-- FOUNDATIONS / 06. ICONOGRAPHY -->
+      <section id="icons" data-tab="foundations" class="section">
+
+        <span class="eyebrow">FOUNDATIONS / 06</span>
+
+        <h2>Iconography</h2>
+
+        <p class="section-intro">
+          One consistent outline icon family across the entire VIMANI experience.
+        </p>
+
+        <div class="icon-grid">
+          <div><span class="icon-sample">⌂</span><p>Home</p></div>
+          <div><span class="icon-sample">◎</span><p>Explore</p></div>
+          <div><span class="icon-sample">◇</span><p>Learning</p></div>
+          <div><span class="icon-sample">↗</span><p>Launch</p></div>
+        </div>
+
+        <div class="info-note">
+          Use one consistent outline icon library in production.
+          Standard sizes: 16px, 20px, 24px and 32px.
+          The symbols above are temporary visual placeholders.
+        </div>
+
+      </section>
+
+
       <!-- 03. COMPONENTS -->
-      <section id="components" class="section">
+      <section id="components" data-tab="components" class="section">
 
         <span class="eyebrow">UI ELEMENTS / 05</span>
 
@@ -416,7 +494,7 @@
           Reusable elements that maintain consistency throughout the website.
         </p>
 
-        <div class="component-block">
+        <div class="component-block" id="comp-buttons">
           <h3>Buttons</h3>
 
           <div class="component-preview">
@@ -426,7 +504,7 @@
           </div>
         </div>
 
-        <div class="component-block">
+        <div class="component-block" id="comp-cards">
           <h3>Cards</h3>
 
           <div class="component-preview card-preview">
@@ -448,7 +526,7 @@
           </div>
         </div>
 
-        <div class="component-block">
+        <div class="component-block" id="comp-forms">
           <h3>Form elements</h3>
 
           <div class="form-demo">
@@ -460,7 +538,7 @@
           </div>
         </div>
 
-        <div class="component-block">
+        <div class="component-block" id="comp-badges">
           <h3>Badges</h3>
 
           <div class="component-preview">
@@ -474,7 +552,7 @@
 
 
       <!-- 04. PATTERNS -->
-      <section id="patterns" class="section">
+      <section id="patterns" data-tab="patterns" class="section">
 
         <span class="eyebrow">DESIGN SYSTEM / 04</span>
 
@@ -521,7 +599,7 @@
 
 
       <!-- NAVIGATION EXAMPLE -->
-      <section id="navigation" class="section">
+      <section id="navigation" data-tab="patterns" class="section">
 
         <span class="eyebrow">PATTERNS / 01</span>
 
@@ -564,62 +642,8 @@
       </section>
 
 
-      <!-- FOUNDATIONS / 05. MOTION -->
-      <section id="motion" class="section">
-
-        <span class="eyebrow">FOUNDATIONS / 05</span>
-
-        <h2>Motion</h2>
-
-        <p class="section-intro">
-          Smooth and interactive movement that supports the user experience.
-        </p>
-
-        <div class="motion-list">
-          <div><strong>80ms</strong><span>Fast — color and opacity</span></div>
-          <div><strong>160ms</strong><span>Base — buttons and dropdowns</span></div>
-          <div><strong>280ms</strong><span>Slow — card and section reveals</span></div>
-          <div><strong>600ms</strong><span>Scene — hero and journey reveals</span></div>
-          <div><strong>900ms</strong><span>Special — featured visual sequences</span></div>
-        </div>
-
-        <div class="motion-demo">
-          <div class="motion-box"></div>
-          <p>Hover over the shape to preview the motion.</p>
-        </div>
-
-      </section>
-
-
-      <!-- FOUNDATIONS / 06. ICONOGRAPHY -->
-      <section id="icons" class="section">
-
-        <span class="eyebrow">FOUNDATIONS / 06</span>
-
-        <h2>Iconography</h2>
-
-        <p class="section-intro">
-          One consistent outline icon family across the entire VIMANI experience.
-        </p>
-
-        <div class="icon-grid">
-          <div><span class="icon-sample">⌂</span><p>Home</p></div>
-          <div><span class="icon-sample">◎</span><p>Explore</p></div>
-          <div><span class="icon-sample">◇</span><p>Learning</p></div>
-          <div><span class="icon-sample">↗</span><p>Launch</p></div>
-        </div>
-
-        <div class="info-note">
-          Use one consistent outline icon library in production.
-          Standard sizes: 16px, 20px, 24px and 32px.
-          The symbols above are temporary visual placeholders.
-        </div>
-
-      </section>
-
-
       <!-- RESPONSIVE PATTERN -->
-      <section id="responsive" class="section">
+      <section id="responsive" data-tab="patterns" class="section">
 
         <span class="eyebrow">PATTERNS / 02</span>
 
@@ -658,7 +682,7 @@
 
 
       <!-- 05. DESIGN PRINCIPLES -->
-      <section id="principles" class="section">
+      <section id="principles" data-tab="principles" class="section">
 
         <span class="eyebrow">DESIGN SYSTEM / 05</span>
 
