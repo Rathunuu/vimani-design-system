@@ -511,6 +511,287 @@ body.tabs-ready .section[data-tab]:not(.tab-active) {
   color: var(--teal);
 }
 
+/* OVERVIEW: STATS ROW */
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 56px;
+}
+
+.stat-card {
+  background: var(--surface);
+  border: 1px solid var(--divider);
+  border-radius: var(--radius-card);
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--motion-slow), box-shadow var(--motion-slow);
+}
+
+.stat-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--navy), var(--teal));
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.stat-card strong {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+  color: var(--heading);
+}
+
+.stat-card span {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+/* OVERVIEW: SIX PRINCIPLES */
+
+.six-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 40px;
+}
+
+.six-card {
+  background: var(--surface);
+  border: 1px solid var(--divider);
+  border-radius: var(--radius-card);
+  padding: 28px 26px;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--motion-slow), box-shadow var(--motion-slow), border-color var(--motion-slow);
+}
+
+.six-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--teal);
+}
+
+.six-number {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: var(--aqua);
+  color: var(--heading);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.six-card h3 {
+  font-size: 16px;
+  line-height: 1.35;
+  margin-top: 22px;
+  color: var(--heading);
+}
+
+.six-card p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-top: 10px;
+}
+
+.six-link {
+  margin-top: auto;
+  padding-top: 22px;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--teal);
+}
+
+.six-link:hover {
+  text-decoration: underline;
+}
+
+/* OVERVIEW: HOW A PAGE IS BUILT */
+
+.layer-list {
+  display: grid;
+  gap: 14px;
+  margin-top: 40px;
+}
+
+.layer-card {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 22px 28px;
+  background: var(--surface);
+  border: 1px solid var(--divider);
+  border-radius: var(--radius-card);
+  transition: transform var(--motion-slow), box-shadow var(--motion-slow);
+}
+
+.layer-card:hover {
+  transform: translateX(6px);
+  box-shadow: var(--shadow-card);
+}
+
+.layer-index {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.layer-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.layer-text h3 {
+  font-size: 16px;
+  color: var(--heading);
+}
+
+.layer-text p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.layer-link {
+  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--teal);
+}
+
+.layer-link:hover {
+  text-decoration: underline;
+}
+
+/* OVERVIEW: EXPLORE THE SYSTEM */
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 40px;
+}
+
+.explore-card {
+  position: relative;
+  display: block;
+  padding: 32px 30px 34px;
+  min-height: 200px;
+  background: var(--surface);
+  border: 1px solid var(--divider);
+  border-radius: var(--radius-panel);
+  transition:
+    transform var(--motion-slow),
+    box-shadow var(--motion-slow),
+    background var(--motion-slow),
+    border-color var(--motion-slow);
+}
+
+.explore-count {
+  display: inline-flex;
+  padding: 6px 14px;
+  background: var(--aqua);
+  color: var(--heading);
+  border-radius: var(--radius-button);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: background var(--motion-slow), color var(--motion-slow);
+}
+
+.explore-card h3 {
+  font-size: 24px;
+  letter-spacing: -0.5px;
+  margin-top: 26px;
+  color: var(--heading);
+  transition: color var(--motion-slow);
+}
+
+.explore-card p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-top: 8px;
+  max-width: 380px;
+  transition: color var(--motion-slow);
+}
+
+.explore-arrow {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--divider);
+  color: var(--heading);
+  font-size: 16px;
+  transition:
+    transform var(--motion-slow),
+    background var(--motion-slow),
+    color var(--motion-slow),
+    border-color var(--motion-slow);
+}
+
+.explore-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+  background: var(--navy);
+  border-color: var(--navy);
+}
+
+.explore-card:hover h3 {
+  color: var(--white);
+}
+
+.explore-card:hover p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.explore-card:hover .explore-count {
+  background: var(--teal);
+  color: var(--white);
+}
+
+.explore-card:hover .explore-arrow {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: var(--white);
+  transform: rotate(45deg);
+}
+
+/* PRINCIPLE CARDS (Foundations intro) */
+
 .principle-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1273,6 +1554,14 @@ input:focus-visible {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .stats-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .six-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .color-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1372,11 +1661,54 @@ input:focus-visible {
   }
 
   .principle-grid,
+  .six-grid,
+  .explore-grid,
   .color-grid,
   .surface-grid,
   .card-preview,
   .guidelines-grid {
     grid-template-columns: 1fr;
+  }
+
+  .stats-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 40px;
+  }
+
+  .stat-card {
+    padding: 20px 18px;
+  }
+
+  .stat-card strong {
+    font-size: 34px;
+  }
+
+  .layer-card {
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 20px;
+  }
+
+  .layer-text {
+    flex-basis: calc(100% - 70px);
+  }
+
+  .layer-link {
+    margin-left: 60px;
+  }
+
+  .layer-card:hover {
+    transform: none;
+  }
+
+  .explore-card {
+    padding: 26px 22px 28px;
+    min-height: 0;
+  }
+
+  .explore-card h3 {
+    font-size: 21px;
   }
 
   .layout-specs {
