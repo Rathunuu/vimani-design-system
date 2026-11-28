@@ -436,6 +436,7 @@ body.tabs-ready .section[data-tab]:not(.tab-active) {
   font-weight: 700;
   margin: 38px 0 20px;
   color: var(--heading);
+  scroll-margin-top: 100px;
 }
 
 /* OVERVIEW */
@@ -788,6 +789,106 @@ body.tabs-ready .section[data-tab]:not(.tab-active) {
   border-color: var(--teal);
   color: var(--white);
   transform: rotate(45deg);
+}
+
+/* PRINCIPLES TAB */
+
+.principle-list {
+  display: grid;
+  gap: 18px;
+  margin-top: 44px;
+}
+
+.principle-row {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 28px;
+  padding: 34px 36px;
+  background: var(--surface);
+  border: 1px solid var(--divider);
+  border-radius: var(--radius-panel);
+  scroll-margin-top: 100px;
+  transition:
+    transform var(--motion-slow),
+    box-shadow var(--motion-slow),
+    border-color var(--motion-slow);
+}
+
+.principle-row:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--teal);
+}
+
+.principle-big {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -3px;
+  color: var(--aqua);
+  -webkit-text-stroke: 1.5px var(--teal);
+  transition: color var(--motion-slow);
+}
+
+.principle-row:hover .principle-big {
+  color: var(--teal);
+}
+
+.principle-body h3 {
+  font-size: 24px;
+  line-height: 1.25;
+  letter-spacing: -0.6px;
+  color: var(--heading);
+}
+
+.principle-tagline {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--teal);
+  margin-top: 8px;
+}
+
+.principle-text {
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--text-muted);
+  margin-top: 14px;
+  max-width: 680px;
+}
+
+.see-it {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.see-it span {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-right: 4px;
+}
+
+.see-it a {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  background: var(--aqua);
+  color: var(--heading);
+  border-radius: var(--radius-button);
+  font-size: 11px;
+  font-weight: 700;
+  transition: background var(--motion-base), color var(--motion-base);
+}
+
+.see-it a:hover {
+  background: var(--navy);
+  color: var(--white);
 }
 
 /* PRINCIPLE CARDS (Foundations intro) */
@@ -1562,6 +1663,16 @@ input:focus-visible {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .principle-row {
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 20px;
+    padding: 28px;
+  }
+
+  .principle-big {
+    font-size: 50px;
+  }
+
   .color-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1668,6 +1779,26 @@ input:focus-visible {
   .card-preview,
   .guidelines-grid {
     grid-template-columns: 1fr;
+  }
+
+  .principle-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 24px 22px;
+    scroll-margin-top: 140px;
+  }
+
+  .principle-big {
+    font-size: 42px;
+    letter-spacing: -2px;
+  }
+
+  .principle-body h3 {
+    font-size: 20px;
+  }
+
+  .principle-row:hover {
+    transform: none;
   }
 
   .stats-row {
