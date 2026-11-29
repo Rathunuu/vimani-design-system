@@ -61,10 +61,11 @@
         <div class="side-group" data-group="foundations">
           <div class="sidebar-label">FOUNDATIONS</div>
           <a href="#foundations" class="nav-link">Introduction</a>
-          <a href="#colors" class="nav-link">Colour &amp; Surfaces</a>
-          <a href="#typography" class="nav-link">Typography</a>
-          <a href="#spacing" class="nav-link">Spacing &amp; Layout</a>
-          <a href="#surfaces" class="nav-link">Shape &amp; Material</a>
+          <a href="#colors" class="nav-link">Colour &amp; surfaces</a>
+          <a href="#typography" class="nav-link">Type</a>
+          <a href="#spacing" class="nav-link">Space</a>
+          <a href="#shape" class="nav-link">Shape</a>
+          <a href="#material" class="nav-link">Material</a>
           <a href="#motion" class="nav-link">Motion</a>
           <a href="#icons" class="nav-link">Iconography</a>
         </div>
@@ -72,15 +73,23 @@
         <div class="side-group" data-group="components">
           <div class="sidebar-label">COMPONENTS</div>
           <a href="#components" class="nav-link">All components</a>
+
+          <div style="font-size:11px;font-weight:700;color:var(--heading);padding:14px 14px 4px;">Actions &amp; inputs</div>
           <a href="#comp-buttons" class="nav-link">Buttons</a>
-          <a href="#comp-cards" class="nav-link">Cards</a>
           <a href="#comp-forms" class="nav-link">Form elements</a>
+
+          <div style="font-size:11px;font-weight:700;color:var(--heading);padding:14px 14px 4px;">Cards</div>
+          <a href="#comp-cards" class="nav-link">Cards</a>
+
+          <div style="font-size:11px;font-weight:700;color:var(--heading);padding:14px 14px 4px;">Data &amp; proof</div>
           <a href="#comp-badges" class="nav-link">Badges</a>
         </div>
 
         <div class="side-group" data-group="patterns">
           <div class="sidebar-label">PATTERNS</div>
-          <a href="#patterns" class="nav-link">Overview</a>
+          <a href="#patterns" class="nav-link">All patterns</a>
+
+          <div style="font-size:11px;font-weight:700;color:var(--heading);padding:14px 14px 4px;">Page structure</div>
           <a href="#navigation" class="nav-link">Navigation</a>
           <a href="#responsive" class="nav-link">Responsive system</a>
         </div>
@@ -246,7 +255,7 @@
               <h3>Layout</h3>
               <p>Sections, grids and frames that size from their content, with no fixed widths.</p>
             </div>
-            <a href="#spacing" class="layer-link">Spacing &amp; layout ↗</a>
+            <a href="#spacing" class="layer-link">Space ↗</a>
           </article>
 
           <article class="layer-card">
@@ -293,7 +302,7 @@
           <a href="#foundations" class="explore-card">
             <span class="explore-count">4 surfaces</span>
             <h3>Foundations</h3>
-            <p>Colour and surfaces, typography, spacing, shape, material and motion.</p>
+            <p>Colour and surfaces, type, space, shape, material, motion and iconography.</p>
             <span class="explore-arrow">↗</span>
           </a>
 
@@ -305,9 +314,9 @@
           </a>
 
           <a href="#patterns" class="explore-card">
-            <span class="explore-count">3 patterns</span>
+            <span class="explore-count">2 patterns</span>
             <h3>Patterns</h3>
-            <p>Navigation, responsive and call-to-action patterns, built from components.</p>
+            <p>Navigation and responsive patterns, built from components.</p>
             <span class="explore-arrow">↗</span>
           </a>
 
@@ -345,13 +354,13 @@
 
           <article class="principle-card">
             <span class="principle-number">02</span>
-            <h3>Typography</h3>
+            <h3>Type</h3>
             <p>Keep text readable with a clear type hierarchy.</p>
           </article>
 
           <article class="principle-card">
             <span class="principle-number">03</span>
-            <h3>Spacing &amp; shape</h3>
+            <h3>Space &amp; shape</h3>
             <p>Build balanced layouts with consistent spacing and shapes.</p>
           </article>
 
@@ -371,7 +380,7 @@
 
         <span class="eyebrow">FOUNDATIONS / 01</span>
 
-        <h2>Color system</h2>
+        <h2>Colour &amp; surfaces</h2>
 
         <p class="section-intro">
           A balanced palette built around confidence, growth and clarity.
@@ -446,12 +455,12 @@
       </section>
 
 
-      <!-- FOUNDATIONS / 02. TYPOGRAPHY -->
+      <!-- FOUNDATIONS / 02. TYPE -->
       <section id="typography" data-tab="foundations" class="section">
 
         <span class="eyebrow">FOUNDATIONS / 02</span>
 
-        <h2>Typography</h2>
+        <h2>Type</h2>
 
         <p class="section-intro">
           Plus Jakarta Sans is the primary typeface across the VIMANI interface.
@@ -502,12 +511,12 @@
       </section>
 
 
-      <!-- FOUNDATIONS / 03. SPACING -->
+      <!-- FOUNDATIONS / 03. SPACE -->
       <section id="spacing" data-tab="foundations" class="section">
 
         <span class="eyebrow">FOUNDATIONS / 03</span>
 
-        <h2>Spacing & layout</h2>
+        <h2>Space</h2>
 
         <p class="section-intro">
           A consistent 4px base scale creates balance and visual rhythm.
@@ -536,15 +545,57 @@
       </section>
 
 
-      <!-- FOUNDATIONS / 04. SHAPE AND MATERIAL -->
-      <section id="surfaces" data-tab="foundations" class="section">
+      <!-- FOUNDATIONS / 04. SHAPE -->
+      <section id="shape" data-tab="foundations" class="section">
 
         <span class="eyebrow">FOUNDATIONS / 04</span>
 
-        <h2>Surfaces</h2>
+        <h2>Shape</h2>
 
         <p class="section-intro">
-          Calm, clean surfaces with soft corners and subtle depth.
+          Soft, friendly corners. Every part uses one of these radii, so shapes
+          feel related across the whole page.
+        </p>
+
+        <div class="layout-specs">
+          <div>
+            <div style="height:56px;margin-bottom:14px;background:var(--aqua);border:1px solid var(--divider);border-radius:11px;"></div>
+            <strong>Input</strong><span>10–12px</span>
+          </div>
+          <div>
+            <div style="height:56px;margin-bottom:14px;background:var(--aqua);border:1px solid var(--divider);border-radius:18px;"></div>
+            <strong>Card</strong><span>16–20px</span>
+          </div>
+          <div>
+            <div style="height:56px;margin-bottom:14px;background:var(--aqua);border:1px solid var(--divider);border-radius:26px;"></div>
+            <strong>Feature panel</strong><span>24–28px</span>
+          </div>
+          <div>
+            <div style="height:56px;margin-bottom:14px;background:var(--aqua);border:1px solid var(--divider);border-radius:999px;"></div>
+            <strong>Button</strong><span>999px</span>
+          </div>
+        </div>
+
+        <div class="token-list">
+          <div>Card radius <code>16–20px</code></div>
+          <div>Feature panel <code>24–28px</code></div>
+          <div>Input radius <code>10–12px</code></div>
+          <div>Button radius <code>999px</code></div>
+        </div>
+
+      </section>
+
+
+      <!-- FOUNDATIONS / 05. MATERIAL -->
+      <section id="material" data-tab="foundations" class="section">
+
+        <span class="eyebrow">FOUNDATIONS / 05</span>
+
+        <h2>Material</h2>
+
+        <p class="section-intro">
+          Calm, clean surfaces with subtle depth. A part sits on any of these
+          four surfaces and stays readable.
         </p>
 
         <div class="surface-grid">
@@ -576,20 +627,18 @@
         </div>
 
         <div class="token-list">
-          <div>Card radius <code>16–20px</code></div>
-          <div>Feature panel <code>24–28px</code></div>
-          <div>Input radius <code>10–12px</code></div>
-          <div>Button radius <code>999px</code></div>
           <div>Border <code>1px solid #D6E5F0</code></div>
+          <div>Card shadow <code>0 8px 28px · 7%</code></div>
+          <div>Hover shadow <code>0 14px 35px · 12%</code></div>
         </div>
 
       </section>
 
 
-      <!-- FOUNDATIONS / 05. MOTION -->
+      <!-- FOUNDATIONS / 06. MOTION -->
       <section id="motion" data-tab="foundations" class="section">
 
-        <span class="eyebrow">FOUNDATIONS / 05</span>
+        <span class="eyebrow">FOUNDATIONS / 06</span>
 
         <h2>Motion</h2>
 
@@ -613,10 +662,10 @@
       </section>
 
 
-      <!-- FOUNDATIONS / 06. ICONOGRAPHY -->
+      <!-- FOUNDATIONS / 07. ICONOGRAPHY -->
       <section id="icons" data-tab="foundations" class="section">
 
-        <span class="eyebrow">FOUNDATIONS / 06</span>
+        <span class="eyebrow">FOUNDATIONS / 07</span>
 
         <h2>Iconography</h2>
 
@@ -661,6 +710,18 @@
           </div>
         </div>
 
+        <div class="component-block" id="comp-forms">
+          <h3>Form elements</h3>
+
+          <div class="form-demo">
+            <label for="demo-name">Full name</label>
+            <input id="demo-name" type="text" placeholder="Enter your name">
+
+            <label for="demo-email">Email address</label>
+            <input id="demo-email" type="email" placeholder="Enter your email">
+          </div>
+        </div>
+
         <div class="component-block" id="comp-cards">
           <h3>Cards</h3>
 
@@ -680,18 +741,6 @@
               <a href="#principles">Explore →</a>
             </article>
 
-          </div>
-        </div>
-
-        <div class="component-block" id="comp-forms">
-          <h3>Form elements</h3>
-
-          <div class="form-demo">
-            <label for="demo-name">Full name</label>
-            <input id="demo-name" type="text" placeholder="Enter your name">
-
-            <label for="demo-email">Email address</label>
-            <input id="demo-email" type="email" placeholder="Enter your email">
           </div>
         </div>
 
@@ -865,8 +914,8 @@
               </p>
               <div class="see-it">
                 <span>See it in</span>
-                <a href="#typography">Typography ↗</a>
-                <a href="#spacing">Spacing &amp; layout ↗</a>
+                <a href="#typography">Type ↗</a>
+                <a href="#spacing">Space ↗</a>
               </div>
             </div>
           </article>
@@ -885,7 +934,7 @@
               <div class="see-it">
                 <span>See it in</span>
                 <a href="#colors">Colour &amp; surfaces ↗</a>
-                <a href="#comp-buttons">Buttons ↗</a>
+                <a href="#material">Material ↗</a>
               </div>
             </div>
           </article>
